@@ -1,0 +1,183 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Header */
+header {
+  background:white;
+  color: #5499b4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+header h1 {
+  color: black;
+  font-size: 1.2rem;
+  object-position: 0%;
+
+  
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+nav a:hover {
+  color: #c47b0d;
+}
+
+.menu-btn {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: #111;
+  padding: 10px;
+}
+
+.mobile-nav a {
+  padding: 10px;
+  
+}
+
+.mobile-nav a:hover {
+  color: #9e4d17;
+}
+
+/* Hero Section */
+.hero {
+  background-color: white;
+  text-align: center;
+  padding: 50px 20px;
+  background-image:url("images/solar-panel-1920-x-1080-background-o1bfvhmd5ua6jwzg.jpg");
+  color:black;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color:black;
+  
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color:#000(146, 129, 31, 0.9);
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  gap: 20px;
+   background-image: url("images/ellectrical.jpg"); 
+}
+
+.card {
+  background: #15c724;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Services */
+.services {
+  background:white;
+  background-image:url("images/Electric-Cable-PNG-Pic.png");
+}
+
+/* Contact */
+.contact {
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+.contact a {
+  color: #fff;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+}
+
+.contact a:hover {
+  color: #b9690e;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  background-image: url("images/ellectrical.jpg"); height: max-content;
+  
+
+}
+  }
+
+
+@media (min-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #aaa;
+    background-image: url("images/ellectrical.jpg"); 
+  }
+  .menu-btn {
+    display: none;
+  }
+  body{
+    background-image: -moz-repeating-linear-gradient();
+  }
+
+#about {
+  background: url("images/solar\ light\ bulb.jpg") no-repeat center center/cover;
+  padding: 60px 20px; /* spacing inside the section */
+  color: black;       /* makes text visible on darker images */
+  text-align: center; /* optional */
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+
+  /* Background image */
+  background: url("images/ellectrical.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+.card {
+  background: rgba(146, 129, 31, 0.9); /* semi-transparent white so text is readable */
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 200px;
+}
+
+  
+}
